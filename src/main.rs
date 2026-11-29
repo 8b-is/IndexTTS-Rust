@@ -745,7 +745,6 @@ use serde::Deserialize;
 struct SpeechMessage {
     voice: String,
     text: String,
-    priority: String,
 }
 
 #[tokio::main]
